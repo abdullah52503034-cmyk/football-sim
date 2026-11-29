@@ -2,7 +2,7 @@
 
 A single-file football world simulator that runs in the browser: national teams, a four-league Nations League, continental tournaments, the World Cup and domestic leagues, all linked in one season calendar. No installation, no server, no sign-up.
 
-**Play online:** `https://YOUR-USERNAME.github.io/football-sim/`  *(replace with your own address after publishing)*
+**Play online:** `https://abdullah52503034-cmyk.github.io/football-sim/`  *(replace with your own address after publishing)*
 
 ## What is inside
 
